@@ -825,6 +825,7 @@
 
 ## Python 
 
+- [divergentlabsxyz/alderson](https://github.com/divergentlabsxyz/alderson) - Self-hosted Rust + ONNX streaming security sidecar for Envoy, CloudTrail, Host, and AI-agent telemetry
 - [RL-Align/RL-Kernel](https://github.com/RL-Align/RL-Kernel) - High-performance RL post-training infrastructure. Designed to achieve bitwise operator-level train-inference consistency across heterogeneous engines and extreme memory efficiency for GRPO, PPO, etc.
 - [clingfei/paper-agent-kit](https://github.com/clingfei/paper-agent-kit) - 
 - [fla-org/flash-linear-attention](https://github.com/fla-org/flash-linear-attention) - 🚀 Efficient implementations for emerging model architectures
